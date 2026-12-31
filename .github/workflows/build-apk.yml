@@ -40,7 +40,6 @@ jobs:
 
           if [ -n "$SDKMANAGER" ]; then
             echo "Found sdkmanager: $SDKMANAGER"
-            chmod +x "$SDKMANAGER"
             # Accept all Android SDK licenses cleanly
             set +o pipefail
             yes | "$SDKMANAGER" --sdk_root="$SDK_DIR" --licenses >/dev/null 2>&1 || true
