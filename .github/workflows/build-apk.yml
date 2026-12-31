@@ -10,6 +10,8 @@ on:
 jobs:
   build-apk:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
       - name: Checkout repository
@@ -86,9 +88,31 @@ jobs:
           chmod +x gradlew
           ./gradlew :app:assembleDebug --no-configuration-cache --stacktrace
 
+      - name: Prepare direct APK file
+        shell: bash
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk JARVIS.apk
+          ls -lh JARVIS.apk
+
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: JARVIS-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: JARVIS.apk
           if-no-files-found: error
+
+      - name: Publish direct APK to GitHub Releases
+        if: github.event_name != 'pull_request'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view latest >/dev/null 2>&1; then
+            gh release upload latest JARVIS.apk --clobber
+          else
+            gh release create latest JARVIS.apk \
+              --target "${{ github.sha }}" \
+              --title "J.A.R.V.I.S. Latest APK" \
+              --notes "Direct installable APK (no ZIP extraction needed). Tap JARVIS.apk below to download and install." \
+              --latest
+          fi
