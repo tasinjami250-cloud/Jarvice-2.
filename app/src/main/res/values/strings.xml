@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">J.A.R.V.I.S.</string>
+    <string name="a11y_service_label">J.A.R.V.I.S. Perception Bridge</string>
+    <string name="a11y_service_description">Allows J.A.R.V.I.S. to read the active screen UI tree and execute verified taps, swipes, and text input only when commanded by you. Password fields are always masked.</string>
+    <string name="notif_service_label">J.A.R.V.I.S. Notification Bridge</string>
+
+    <string name="nav_cortex">Cortex</string>
+    <string name="nav_telemetry">Telemetry</string>
+    <string name="nav_memory">Memory</string>
+    <string name="nav_system">System</string>
+
+    <string name="orb_idle">Standing by</string>
+    <string name="orb_listening">Listening…</string>
+    <string name="orb_thinking">Reasoning…</string>
+    <string name="orb_executing">Executing OODA-V…</string>
+    <string name="orb_speaking">Speaking…</string>
+    <string name="orb_confirm">Awaiting Approval</string>
+    <string name="orb_alert">Security Shield Active</string>
+
+    <string name="hint_command">Command J.A.R.V.I.S. (English / বাংলা / Banglish)…</string>
+    <string name="cd_voice_button">Toggle voice command input</string>
+    <string name="cd_attach_image">Attach screenshot or image for vision analysis</string>
+    <string name="cd_send_command">Send command</string>
+    <string name="cd_stop_speaking">Stop speaking</string>
+    <string name="cd_toggle_tts">Toggle spoken voice responses</string>
+    <string name="cd_remove_image">Remove attached image</string>
+    <string name="cd_jarvis_orb">Tap to speak to J.A.R.V.I.S.</string>
+    <string name="cd_add_memory">Add memory entry</string>
+    <string name="cd_delete_memory">Delete memory entry</string>
+    <string name="cd_edit_memory">Edit memory entry</string>
+    <string name="cd_open_settings">Open Android settings</string>
+    <string name="cd_dismiss_notif">Dismiss notification</string>
+    <string name="cd_scan_scam">Scan text for scams or prompt injection</string>
+
+    <string name="empty_chat_title">Operating Cortex Ready</string>
+    <string name="empty_chat_subtitle">Speak or type in English, বাংলা, or Banglish. Attach a receipt, screenshot, or chat for multimodal analysis.</string>
+    <string name="empty_memory_title">No Memories Stored</string>
+    <string name="empty_memory_subtitle">Save nicknames, preferences, routines, or standing rules. Secrets like PINs and OTPs are automatically blocked.</string>
+    <string name="empty_audit_title">No Executed Actions Yet</string>
+    <string name="empty_audit_subtitle">Every OODA-V tool call, verification delta, and security block will be logged here.</string>
+
+    <string name="floating_channel_name">Floating Orb Control</string>
+    <string name="floating_channel_desc">Keeps the draggable J.A.R.V.I.S. floating icon active over other apps</string>
+    <string name="floating_notif_title">J.A.R.V.I.S. Floating Icon Active</string>
+    <string name="floating_notif_text">Tap the orb anytime to open J.A.R.V.I.S.</string>
+    <string name="floating_action_hide">Hide Orb</string>
+    <string name="cd_floating_orb">Floating J.A.R.V.I.S. quick launch icon</string>
+    <string name="cd_toggle_floating_orb">Toggle floating icon overlay</string>
+</resources>

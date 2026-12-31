@@ -1,0 +1,6 @@
+{
+  "name": "J.A.R.V.I.S.",
+  "description": "Autonomous Android AI operating cortex powered by Gemini with live device telemetry, Bengali & English voice control, multimodal vision analysis, tiered safety confirmations, OS bridge tools, and persistent local memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

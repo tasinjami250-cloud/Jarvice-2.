@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+    <!-- Deep obsidian titanium shell -->
+    <path
+        android:fillColor="#F005070C"
+        android:pathData="M28,2A26,26 0,1 1,27.999 2Z" />
+    <!-- Brushed platinum outer bevel -->
+    <path
+        android:pathData="M28,3.2A24.8,24.8 0,1 1,27.999 3.2Z"
+        android:strokeWidth="2.2"
+        android:strokeColor="#99A6B5C9" />
+    <!-- Subtle inner shadow ring -->
+    <path
+        android:pathData="M28,6.5A21.5,21.5 0,1 1,27.999 6.5Z"
+        android:strokeWidth="1.2"
+        android:strokeColor="#66213148" />
+    <!-- Luminous sapphire-cyan outer arc ring -->
+    <path
+        android:pathData="M28,8.5A19.5,19.5 0,1 1,27.999 8.5Z"
+        android:strokeWidth="2.6"
+        android:strokeColor="#FF4FE3FF" />
+    <!-- Warm champagne-gold concentric micro filament -->
+    <path
+        android:pathData="M28,13.5A14.5,14.5 0,1 1,27.999 13.5Z"
+        android:strokeWidth="1.4"
+        android:strokeColor="#E6F5B85B" />
+    <!-- Optical glass lens aperture -->
+    <path
+        android:fillColor="#FF0A1420"
+        android:pathData="M28,17.2A10.8,10.8 0,1 1,27.999 17.2Z"
+        android:strokeWidth="1.2"
+        android:strokeColor="#804FE3FF" />
+    <!-- Inner lens reflection crescent -->
+    <path
+        android:pathData="M21.5,23.5A8,8 0,0 1,31 20.4"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeColor="#B3E8FAFF" />
+    <!-- Core iris dot -->
+    <path
+        android:fillColor="#FF4FE3FF"
+        android:pathData="M28,24.6A3.4,3.4 0,1 1,27.999 24.6Z" />
+</vector>
